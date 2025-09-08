@@ -1,0 +1,21 @@
+#include "star.h"
+
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// Constructor / Destructor
+
+
+Star::Star(const QString& name, const QColor& color, const QPointF& center)
+    :   AbstractSpaceObject(nullptr, center, 255, 255) {
+
+    setName(name);
+    setColor(color);
+}
+
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// Functions
+
+void Star::advance() {}
+
+QString Star::getInfo() const {
+    return "Name : Sun\nType : Star";
+}
